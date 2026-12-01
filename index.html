@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <!--viewport: sin esta línea el móvil muestra la página "reducida" y el responsive no funciona-->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Panel de logistica</title>
+    <title>Pulso Envío</title>
 
     <!--1º Bootstrap, 2º tu CSS: si dos reglas chocan, gana la última-->
     <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
@@ -20,7 +20,12 @@
         <!--SIDEBAR (SOLO ESCRITORIO)-->
         <!--flex-shrink-0: el sidebar nose encoge aunque la tabla sea ancha
             d-none d-lg-block: oculto en el móvil, visible a partir de pantalla grande-->
-        <nav class="sidebar d-none d-lg-block">
+        <nav class="sidebar d-none d-lg-block flex-column flex-shrink-0 bg-white border-end p-3" style="width: 260px;">
+            <!--Marca / logo del panel-->
+            <a href="index.html" class="d-flex align-items-center mb-4 text-decoration-none">
+                <i class="bi bi-box-seam fs-3 text-primary me-2"></i>
+                <span class="fs-4 fw-bold text-dark">Pulso Envío</span>
+            </a>
 
         </nav>
     </div>
