@@ -36,7 +36,33 @@
                 <li><a href="almacen.html" class="nav-link text-body-secondary"><i class="bi bi-house me-2"></i>Almacén</a></li>
                 <li><a href="incidencias.html" class="nav-link text-body-secondary"><i class="bi bi-exclamation-triangle me-2"></i>Incidencias</a></li>
             </ul>
+            <!--mt-auto empuja este bloque al fondo del sidebar (truco de flex)-->
+            <div class="mt-auto small text-body-secondary border-top pt-3">
+                Sesión: Iván
+            </div>
         </nav>
+
+        <!-- OFFCANVAS (MENÚ LATERAL DEL MÓVIL):
+            Mismo contenidoo que el sidebar pero dentro de un panel deslizante.
+            off-canvas-lg: Por debajo de lg se desliza; en escritorio molesta
+        -->
+            <div class="offcanvas-lg off-canvas-start bg-white" tabindex="-1" id="menuMovil">
+                <div class="offcanvas-header border-bottom">
+                    <span class="fs-5 fw-bold"><i class="bi bi-box-seam text-primary me"></i>Pulso Envío</span>
+                    <!--btn-close dibuja la X de cerrar; data-bs-dismiss la conecta con el panel-->
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="nav nav-pills flex-column gap-1">
+                        <li><a href="index.html"class="nav-link active"><i class="bi bi-truck me-2"></i></a></li>
+                        <li><a href="rutas.html" class="nav-link text-body-secondary"><i class="bi bi-signpost-split me-2"></i></a></li>
+                        <li><a href="conductores.html" class="nav-link text-body-secondary"><i class="bi bi-person-badge me-2"></i></a></li>
+                        <li><a href="almacen.html" class="nav-link text-body-secondary"><i class="bi bi-house me-2"></i></a></li>
+                        <li><a href="incidencias.html" class="nav-link text-body-secondary"><i class="bi bi-exclamation-triangle me-2"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <!--ZONA DE CONTENIDO-->
     </div>
 </body>
 </html>
