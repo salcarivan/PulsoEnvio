@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- viewport: sin esta línea el móvil muestra la página "reducida" y el responsive no funciona -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Almacén</title>
+
+    <!-- 1º Bootstrap, 2º tu CSS: si dos reglas chocan, gana la última -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!--
+        LAYOUT RAÍZ: d-flex pone sidebar y contenido en fila;
+        min-vh-100 hace que ocupe toda la pantalla
+    -->
+    <div class="d-flex min-vh-100">
+
+        <!-- SIDEBAR (SOLO ESCRITORIO) -->
+        <!--
+            flex-shrink-0: el sidebar no se encoge aunque la tabla sea ancha
+            d-none d-lg-block: oculto en el móvil, visible a partir de pantalla grande
+            NOTA: se añade d-flex y flex-column porque d-none d-lg-block lo convierte en block
+        -->
+        <nav class="sidebar d-none d-lg-flex flex-column flex-shrink-0 bg-white border-end p-3" style="width: 260px;">
+            <!-- Marca / logo del panel -->
+            <a href="index.html" class="d-flex align-items-center mb-4 text-decoration-none">
+                <i class="bi bi-box-seam fs-3 text-primary me-2"></i>
+                <span class="fs-4 fw-bold text-dark">Pulso Envío</span>
+            </a>
+
+            <!-- Lista de navegación: nav-pills da el fondo redondeado, flex-column la apila -->
+            <ul class="nav nav-pills flex-column gap-1">
+                <!-- active: resalta la página actual -->
+                <li><a href="index.html" class="nav-link text-body-secondary"><i class="bi bi-truck me-2"></i>Envíos</a></li>
+                <li><a href="rutas.html" class="nav-link text-body-secondary"><i class="bi bi-signpost-split me-2"></i>Rutas</a></li>
+                <li><a href="conductores.html" class="nav-link text-body-secondary"><i class="bi bi-person-badge me-2"></i>Conductores</a></li>
+                <li><a href="almacen.html" class="nav-link active"><i class="bi bi-house me-2"></i>Almacén</a></li>
+                <li><a href="incidencias.html" class="nav-link text-body-secondary"><i class="bi bi-exclamation-triangle me-2"></i>Incidencias</a></li>
+            </ul>
+
+            <!-- mt-auto empuja este bloque al fondo del sidebar -->
+            <div class="mt-auto small text-body-secondary border-top pt-3">
+                Sesión: Iván
+            </div>
+        </nav>
+
+        <!-- OFFCANVAS (MENÚ LATERAL DEL MÓVIL) -->
+<!-- d-lg-none: oculta el panel entero a partir de lg (escritorio) -->
+<div class="offcanvas-lg offcanvas-start bg-white d-lg-none" tabindex="-1" id="menuMovil">
+    <div class="offcanvas-header border-bottom">
+        <span class="fs-5 fw-bold">
+            <i class="bi bi-box-seam text-primary me-2"></i>Pulso Envío
+        </span>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="nav nav-pills flex-column gap-1">
+            <li><a href="index.html" class="nav-link text-body-secondary"><i class="bi bi-truck me-2"></i>Envíos</a></li>
+            <li><a href="rutas.html" class="nav-link text-body-secondary"><i class="bi bi-signpost-split me-2"></i>Rutas</a></li>
+            <li><a href="conductores.html" class="nav-link text-body-secondary"><i class="bi bi-person-badge me-2"></i>Conductores</a></li>
+            <li><a href="almacen.html" class="nav-link active"><i class="bi bi-house me-2"></i>Almacén</a></li>
+            <li><a href="incidencias.html" class="nav-link text-body-secondary"><i class="bi bi-exclamation-triangle me-2"></i>Incidencias</a></li>
+        </ul>
+    </div>
+</div>
+        <!-- ZONA DE CONTENIDO -->
+        <!-- Aquí iría el contenido principal de cada página -->
+        <main class="flex-grow-1 p-4">
+            <!-- Botón para abrir el menú en móvil -->
+           <button class="btn btn-primary d-lg-none mb-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuMovil" aria-controls="menuMovil">
+    <i class="bi bi-list"></i> Menú
+</button>
+            
+            <h1>Contenido principal</h1>
+            <p>Aquí iría la tabla de envíos, rutas, etc.</p>
+        </main>
+
+    </div>
+
+    <!-- IMPORTANTE: Bootstrap JS es necesario para que funcione el offcanvas y el menú móvil -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
