@@ -67,15 +67,18 @@
     </div>
 </div>
         <!-- ZONA DE CONTENIDO -->
-        <!-- Aquí iría el contenido principal de cada página -->
-        <main class="flex-grow-1 p-4">
-            <!-- Botón para abrir el menú en móvil -->
-           <button class="btn btn-primary d-lg-none mb-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuMovil" aria-controls="menuMovil">
-    <i class="bi bi-list"></i> Menú
-</button>
-            
-            <h1>Contenido principal</h1>
-            <p>Aquí iría la tabla de envíos, rutas, etc.</p>
+        <!-- overflow-auto: si algo es más ancho que la pantalla, hay scroll aquí dentro, no rompe el sidebar -->
+        <main class="flex-grow-1 overflow-auto bg-light">
+
+            <header class="d-flex justify-content-between aling-items-center bg-white border-bottom p-3 sticky-top">
+                <div class="d-flex aling-items-center">
+                    <!-- Botón para abrir el menú en móvil -->
+                    <button class="btn btn-primary d-lg-none mb-3" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#menuMovil" aria-controls="menuMovil">
+                        <i class="bi bi-list"></i> Menú
+                    </button>
+                </div>
+            </header>
         </main>
 
     </div>
