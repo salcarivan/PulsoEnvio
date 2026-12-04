@@ -1,0 +1,19 @@
+/* Estilos para el título */
+.page-title {
+    font-weight: 600; /* Un poco más de peso */
+    color: #333;
+    /* Transición suave por si cambia de tamaño la ventana */
+    transition: all 0.3s ease; 
+}
+
+/* Ajustes específicos para móvil (menos de 992px que es el breakpoint de lg) */
+@media (max-width: 991.98px) {
+    .page-title {
+        /* Esto asegura que si el título es muy largo no se superponga a los botones */
+        max-width: 50%; 
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-size: 1.1rem; /* Un poco más grande en móvil */
+    }
+}
