@@ -3,20 +3,28 @@
 
 <head>
     <meta charset="UTF-8">
+    <!-- Hace que el ancho de la página coincida con el ancho real del dispositivo. -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Pulso Envío</title>
+    <!-- Bootstrap primero y los estilos propios al final para poder personalizarlo. -->
     <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="vendor/icons/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
+    <!-- flex-grow-1 ocupa el espacio que sobra junto al menú; overflow-auto permite
+         desplazar el contenido si es más grande; bg-light usa el fondo claro de Bootstrap. -->
     <main class="flex-grow-1 overflow-auto bg-light">
+        <!-- p-4 añade padding (espacio interior) en los cuatro lados. -->
         <div class="p-4">
+            <!-- text-body-secondary muestra el texto con el color secundario de Bootstrap. -->
             <p class="text-body-secondary">El contenido de cada página va aquí dentro</p>
         </div>
     </main>
 
+    <!-- Bootstrap JS activa componentes interactivos como offcanvas y dropdown.
+         layout.js debe ir después: crea el menú y el encabezado de esta página. -->
     <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="js/layout.js"></script>
 </body>

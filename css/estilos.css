@@ -1,4 +1,4 @@
-/* Estilos para el título */
+/* page-title es una clase propia (no de Bootstrap) para dar estilo al título. */
 .page-title {
     font-weight: 600; /* Un poco más de peso */
     color: #333;
