@@ -66,7 +66,7 @@ const kpis =[
     }
 ];
 // Función componente: recibe UN kpi y devuelve su estructura HTML en forma de card
-function crearKPI({eiqueta, valor,icono, color}){
+function crearKpi({etiqueta, valor, icono, color}){
     return `
         <div class="col">
       <div class="card h-100">
