@@ -21,6 +21,36 @@
             <!-- text-body-secondary muestra el texto con el color secundario de Bootstrap. -->
             <p class="text-body-secondary">El contenido de cada página va aquí dentro</p>
         </div>
+
+        <!-- Envoltorio responsive: OBLIGATORIO con tablas de datos.
+     table-responsive pone scroll horizontal SOLO dentro de este div
+     cuando la tabla es más ancha que la pantalla; sin él, una tabla
+     ancha empuja el layout y rompe el sidebar. La tabla de por sí
+     no sabe que es responsive: lo es gracias a este div que la envuelve. -->
+        <div class="table-respponsive mb-4">
+            <!-- La tabla en sí:
+       table ....... estilos base de Bootstrap (bordes, alineación, padding).
+       table-hover . la fila se resalta al pasar el ratón: ayuda a leer
+                     filas anchas sin perder el sitio.
+       align-middle  centra el contenido de las celdas verticalmente;
+                     importante porque el badge y el botón miden distinto
+                     que el texto y sin esto quedarían desalineados. -->
+            <table class="table table-hover aling-middle">
+                <!-- thead: cabecera. text-uppercase small text-body-secondary la deja
+         discreta, igual que las etiquetas de los KPI (misma jerarquía visual). -->
+                <thead>
+                    <tr>
+                        <th class="text-uppercase small text-body-secondary">ID</th>
+                        <th class="text-uppercase small text-body-secondary">Destino</th>
+                        <th class="text-uppercase small text-body-secondary">Conductor</th>
+                        <th class="text-uppercase small text-body-secondary">Estado</th>
+                        <th class="text-uppercase small text-body-secondary">Fecha</th>
+                        <th></th><!--Columna vacía para el botón "Ver", sin título-->
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
     </main>
 
     <!-- Bootstrap JS activa componentes interactivos como offcanvas y dropdown.
