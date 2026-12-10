@@ -31,7 +31,7 @@ const kpis =[
     {
         etiqueta: 'Retrasos',
         valor: rand(1,15),
-        icono:'bi-eclamation-triangle',
+        icono:'bi-exclamation-triangle',
         color: 'danger'
     },
     {
@@ -43,7 +43,7 @@ const kpis =[
     {
         etiqueta: 'Incidencias reportadas en ruta',
         valor: rand(0,5),
-        icono: 'bi-singpost-split',
+        icono: 'bi-signpost-split',
         color: 'warning'
     },
     {
