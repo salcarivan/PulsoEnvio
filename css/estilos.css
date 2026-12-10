@@ -17,3 +17,12 @@
         font-size: 1.1rem; /* Un poco más grande en móvil */
     }
 }
+
+/* MAPA*/
+.mapa-iframe{
+    width: 100%;
+    aspect-ratio: 16/9; /*el alto se calcula a parir del ancho*/
+    border: 0;
+    display: block;
+    filter: grayscale(1) contrast(1.1)
+}

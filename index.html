@@ -18,16 +18,18 @@
     <main class="flex-grow-1 overflow-auto bg-light">
         <!-- p-4 añade padding (espacio interior) en los cuatro lados. -->
         <div class="p-4">
-            <!-- Envoltorio responsive: OBLIGATORIO con tablas de datos.
-                table-responsive pone scroll horizontal SOLO dentro de este div
-                cuando la tabla es más ancha que la pantalla; sin él, una tabla
-                ancha empuja el layout y rompe el sidebar. La tabla de por sí
-                no sabe que es responsive: lo es gracias a este div que la envuelve. -->
-
-            <div id="complex-grid">
+            <div id="complex-grid" class="d-flex flex-column gap-4">
                 <div class="fila1 row g-4">
                     <div class="mapa col-lg-8">
-                        <div class="card h-100"></div>
+                        <div class="card h-100">
+                            <div class="card-body mapa-wrapper">
+                                <iframe class="mapa-iframe"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.522!2d-3.703790!3d40.420280!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI1JzEzLjAiTiAzwrA0MicxMy42Ilc!5e0!3m2!1ses!2ses!4v1700000000000"
+                                    title="Ubicación de Sakura en el mapa" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
                     </div>
                     <div class="lateral col-lg-4">
                         <div class="d-flex flex-column gap-4 h-100">
@@ -36,7 +38,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="fila2 row g-4">
+                <div class="row g-4">
                     <div class="col-12">
                         <div class="card">
                             <div class="card-body">
